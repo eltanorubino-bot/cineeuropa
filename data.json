@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-19T19:37:01.319872",
+  "last_updated": "2026-12-20T01:46:29.251451",
   "news": [
+    {
+      "id": "e6146479d4ef",
+      "title": "Crítica de “Avengers: Doomsday”, film codirigido por Anthony y Joe Russo",
+      "source": "A Sala Llena",
+      "date": "SÁB 19 DIC 2026",
+      "date_iso": "2026-12-19T22:40:12",
+      "venue": "",
+      "image": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80",
+      "cat": "ESTRENOS",
+      "excerpt": "En el año 2008, la industria cinematográfica atravesó un punto de inflexión con el estreno de Iron Man, marcando el inicio del Universo Cinematográfico de Marvel. Lejos de presentarse como una propuesta creativa ambiciosa, el film conquistó tanto a la crítica especializada como a los fanáticos de...",
+      "url": "https://asalallena.com.ar/critica-de-avengers-doomsday-film-codirigido-por-anthony-y-joe-russo/"
+    },
     {
       "id": "e147ebfcfe39",
       "title": "Crítica de “Duna. Parte tres” (Dune: Part Three), film dirigido por Denis Villeneuve",
@@ -588,18 +600,6 @@
       "cat": "FESTIVALES",
       "excerpt": "SÓLO EL AMOR, EL IGNORANTE AMOR Islandia es un país que parece salido de un cuento fantástico o de una novela de aventuras. Entre auroras boreales de colores fantasmagóricos, volcanes en ebullición constante, terremotos, géiseres y veranos interminables se alza esta isla de ensueño que estimula l...",
       "url": "https://asalallena.com.ar/festival-escenario-cine-musica-islandia/"
-    },
-    {
-      "id": "9ddfa8f6fc17",
-      "title": "\"Woman Unknown\", de May El-Toukhy, se llevó el León de Oro",
-      "source": "Escribiendo Cine",
-      "date": "DOM 13 SEP 2026",
-      "date_iso": "2026-09-13T00:47:21.671692",
-      "venue": "",
-      "image": "https://escribiendocine.com/images/custom/sin-imagen.jpg?_v=164",
-      "cat": "FESTIVALES",
-      "excerpt": "",
-      "url": "https://escribiendocine.com/noticias/2026/09/12/25060-todos-los-ganadores-de-los-premios-oficiales-de-la-mostra-de-venecia-2026"
     }
   ],
   "releases": [
